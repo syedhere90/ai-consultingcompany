@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "International Visa Consultancy Website Demo" },
+      { title: "AI Consulting Company" },
       { name: "description", content: "One multidisciplinary team for web, mobile, branding, growth, AI, Quantum Computing and Fintech/Blockchain." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "International Visa Consultancy Website Demo" },
+      { property: "og:title", content: "AI Consulting Company" },
       { property: "og:description", content: "One multidisciplinary team for web, mobile, branding, growth, AI, Quantum Computing and Fintech/Blockchain." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

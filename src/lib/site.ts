@@ -12,7 +12,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export const BRAND_NAME = "International Visa Consultancy Website Demo";
+export const BRAND_NAME = "AI Consulting Company";
 export const CONTACT_EMAIL = "info@example.com";
 
 export type ServiceCategory = "creative" | "emerging";
