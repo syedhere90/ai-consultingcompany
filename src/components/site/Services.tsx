@@ -51,7 +51,7 @@ export function Services() {
                   })
                 }
                 className={cn(
-                  "cursor-pointer rounded-full px-4 py-2 text-sm font-medium whitespace-nowrap transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-hidden",
+                  "cursor-pointer rounded-full px-2.5 py-2 text-sm font-medium whitespace-nowrap sm:px-4 transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-hidden",
                   selected
                     ? "bg-brand text-brand-foreground"
                     : "text-muted-foreground hover:bg-surface-strong hover:text-foreground",
@@ -63,7 +63,11 @@ export function Services() {
           })}
         </div>
 
-        <div className="mt-8 grid grid-flow-row-dense gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Keyed on the filter so the grid fades in each time the filter changes. */}
+        <div
+          key={active}
+          className="mt-8 grid animate-in grid-flow-row-dense gap-4 duration-300 ease-out fade-in sm:grid-cols-2 lg:grid-cols-3 motion-reduce:animate-none"
+        >
           {visible.map((service) => {
             const Icon = service.icon;
             return (

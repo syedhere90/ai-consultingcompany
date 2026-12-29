@@ -7,6 +7,7 @@ import { Hero } from "@/components/site/Hero";
 import { Process } from "@/components/site/Process";
 import { Services } from "@/components/site/Services";
 import { Showcase } from "@/components/site/Showcase";
+import { TrustStrip } from "@/components/site/TrustStrip";
 import { BRAND_NAME } from "@/lib/site";
 
 const DESCRIPTION =
@@ -38,6 +39,7 @@ function Index() {
       <Header />
       <main>
         <Hero />
+        <TrustStrip />
         <Services />
         <Showcase />
         <Process />
