@@ -9,7 +9,9 @@
 @source "../src";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+/* Dark is the default look; the "light" class on <html> switches to the light one. */
+@custom-variant dark (&:not(.light *));
+@custom-variant light (&:is(.light *));
 
 /*
  * Design system definition.
@@ -129,49 +131,53 @@
   --surface: oklch(1 0 0 / 1.5%);
   --surface-strong: oklch(1 0 0 / 5%);
   --dash: oklch(1 0 0 / 16%);
+  --dot: oklch(1 0 0 / 4%);
 }
 
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: var(--card);
-  --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
-  --brand: oklch(0.707 0.165 254.624);
-  --brand-foreground: oklch(0.129 0.042 264.695);
-  --brand-indigo: oklch(0.673 0.182 276.935);
-  --brand-soft: oklch(0.279 0.041 260.031);
-  --surface: oklch(0.17 0.042 265);
-  --surface-strong: oklch(0.208 0.042 265.755);
-  --dash: oklch(1 0 0 / 20%);
+.light {
+  color-scheme: light;
+  --background: oklch(0.984 0.003 247.9);
+  --foreground: oklch(0.208 0.042 265.8);
+  --card: oklch(1 0 0 / 60%);
+  --card-foreground: oklch(0.208 0.042 265.8);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.208 0.042 265.8);
+  --primary: oklch(0.208 0.042 265.8);
+  --primary-foreground: oklch(0.984 0.003 247.9);
+  --secondary: oklch(0.208 0.042 265.8 / 5%);
+  --secondary-foreground: oklch(0.208 0.042 265.8);
+  --muted: oklch(0.208 0.042 265.8 / 5%);
+  --muted-foreground: oklch(0.446 0.043 257.3);
+  --accent: oklch(0.208 0.042 265.8 / 7%);
+  --accent-foreground: oklch(0.208 0.042 265.8);
+  --destructive: oklch(0.577 0.245 27.3);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.208 0.042 265.8 / 10%);
+  --input: oklch(0.208 0.042 265.8 / 18%);
+  --ring: oklch(0.546 0.245 262.9);
+  --chart-1: oklch(0.546 0.245 262.9);
+  --chart-2: oklch(0.623 0.188 259.8);
+  --chart-3: oklch(0.446 0.043 257.3);
+  --chart-4: oklch(0.584 0.097 261.7);
+  --chart-5: oklch(0.208 0.042 265.8);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.208 0.042 265.8);
+  --sidebar-primary: oklch(0.546 0.245 262.9);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.208 0.042 265.8 / 5%);
+  --sidebar-accent-foreground: oklch(0.208 0.042 265.8);
+  --sidebar-border: oklch(0.208 0.042 265.8 / 10%);
+  --sidebar-ring: oklch(0.546 0.245 262.9);
+  /* Deeper blues so the accent keeps its contrast on a light page. */
+  --brand: oklch(0.546 0.245 262.9);
+  --brand-light: oklch(0.488 0.243 264.4);
+  --brand-foreground: oklch(1 0 0);
+  --brand-soft: oklch(0.546 0.245 262.9 / 8%);
+  --glow: oklch(0.623 0.188 259.8);
+  --surface: oklch(0.208 0.042 265.8 / 2%);
+  --surface-strong: oklch(0.208 0.042 265.8 / 5%);
+  --dash: oklch(0.208 0.042 265.8 / 24%);
+  --dot: oklch(0.208 0.042 265.8 / 7%);
 }
 
 @layer base {
@@ -198,7 +204,7 @@
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: radial-gradient(circle, oklch(1 0 0 / 4%) 1px, transparent 1.5px);
+    background-image: radial-gradient(circle, var(--dot) 1px, transparent 1.5px);
     background-size: 24px 24px;
   }
 

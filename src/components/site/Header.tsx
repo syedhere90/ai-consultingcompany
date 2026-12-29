@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { NAV_LINKS } from "@/lib/site";
 
 import { Logo } from "./Logo";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -27,6 +28,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center justify-end gap-2">
+          <ThemeToggle />
           <Button asChild variant="pill" size="pill" className="hidden sm:inline-flex">
             <a href="#contact">Get Started</a>
           </Button>
