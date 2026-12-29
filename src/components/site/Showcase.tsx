@@ -48,7 +48,7 @@ export function Showcase() {
                 <ul className="mt-6 space-y-3">
                   {row.points.map((point) => (
                     <li key={point} className="flex items-start gap-3 text-sm text-foreground">
-                      <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand">
+                      <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-surface-strong text-foreground">
                         <Check className="size-3" strokeWidth={2.5} aria-hidden />
                       </span>
                       {point}

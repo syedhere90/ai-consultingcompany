@@ -6,7 +6,7 @@ export function LogoMark({ className }: { className?: string }) {
       <rect width="32" height="32" rx="8" className="fill-foreground" />
       <rect x="8" y="8" width="7" height="7" rx="2" className="fill-background" />
       <rect x="17" y="8" width="7" height="7" rx="3.5" className="fill-brand" />
-      <rect x="8" y="17" width="7" height="7" rx="3.5" className="fill-brand-indigo" />
+      <rect x="8" y="17" width="7" height="7" rx="3.5" className="fill-brand-light" />
       <rect x="17" y="17" width="7" height="7" rx="2" className="fill-background" />
     </svg>
   );

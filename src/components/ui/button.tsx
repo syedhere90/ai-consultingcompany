@@ -18,7 +18,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
         pill: "rounded-full bg-primary text-primary-foreground hover:bg-primary/90",
         brand:
-          "rounded-full bg-linear-to-r from-brand to-brand-indigo text-brand-foreground shadow-glow transition-[filter] hover:brightness-110",
+          "rounded-full bg-brand text-brand-foreground shadow-cta hover:bg-brand-light",
         "pill-outline":
           "rounded-full border border-border bg-surface-strong text-foreground backdrop-blur-md hover:bg-accent",
       },

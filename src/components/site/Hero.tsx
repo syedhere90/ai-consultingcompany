@@ -6,14 +6,14 @@ import { ImagePlaceholder } from "./ImagePlaceholder";
 
 export function Hero() {
   return (
-    <section id="top" className="px-5 pt-16 pb-20 sm:pt-24 lg:px-8 lg:pb-28">
+    <section id="top" className="hero-glow px-5 pt-16 pb-20 sm:pt-24 lg:px-8 lg:pb-28">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface-strong px-3.5 backdrop-blur-md py-1.5 text-xs font-medium text-muted-foreground">
-            <Sparkles className="size-3.5 text-brand" aria-hidden />
+            <Sparkles className="size-3.5 text-muted-foreground" aria-hidden />
             Digital Engineering &amp; Emerging Tech
           </span>
-          <h1 className="mt-7 text-4xl leading-[1.12] font-semibold tracking-[-0.035em] text-balance text-gradient sm:text-5xl lg:text-6xl">
+          <h1 className="mt-7 text-4xl leading-[1.08] font-semibold tracking-[-0.035em] text-balance text-foreground sm:text-5xl lg:text-6xl">
             Build, design, and scale modern digital products.
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">

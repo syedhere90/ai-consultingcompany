@@ -83,7 +83,7 @@ export function Contact() {
     <section id="contact" className="px-5 py-20 lg:px-8 lg:py-28">
       <div className="mx-auto grid max-w-6xl glass overflow-hidden rounded-3xl border border-border lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
         <div className="border-b border-border bg-surface p-8 sm:p-12 lg:border-r lg:border-b-0">
-          <p className="text-sm font-medium text-brand">Contact</p>
+          <p className="text-sm font-medium text-muted-foreground">Contact</p>
           <h2 className="mt-3 text-3xl leading-tight font-semibold tracking-[-0.03em] text-foreground sm:text-4xl">
             Let&rsquo;s discuss your project
           </h2>
@@ -93,9 +93,9 @@ export function Contact() {
           </p>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="mt-8 inline-flex items-center gap-3 rounded-full border border-border bg-surface-strong px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-dash"
+            className="mt-8 inline-flex items-center gap-3 rounded-full border border-border bg-surface-strong px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-brand-light/35"
           >
-            <Mail className="size-4 text-brand" aria-hidden />
+            <Mail className="size-4 text-muted-foreground" aria-hidden />
             {CONTACT_EMAIL}
           </a>
         </div>
@@ -106,7 +106,7 @@ export function Contact() {
               role="status"
               className="flex h-full min-h-80 flex-col items-center justify-center text-center"
             >
-              <span className="flex size-12 items-center justify-center rounded-full bg-brand-soft text-brand">
+              <span className="flex size-12 items-center justify-center rounded-full bg-brand-soft text-brand-light">
                 <CheckCircle2 className="size-6" aria-hidden />
               </span>
               <h3 className="mt-5 text-xl font-semibold tracking-tight text-foreground">

@@ -29,13 +29,13 @@ export function Process() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading eyebrow="Process" title="How We Work" />
 
-        <ol className="mt-12 grid border-t border-border sm:grid-cols-2 lg:grid-cols-4 lg:border-t-0">
+        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((step) => (
             <li
               key={step.number}
-              className="border-b border-border py-8 sm:px-6 sm:odd:border-r sm:odd:pl-0 lg:border-r lg:border-b-0 lg:px-8 lg:py-2 lg:first:pl-0 lg:last:border-r-0 lg:odd:pl-8 lg:first:odd:pl-0"
+              className="glass rounded-2xl border border-border p-6 transition-colors duration-200 hover:border-brand-light/35 hover:bg-brand-light/5"
             >
-              <span className="font-mono text-sm font-medium text-brand">{step.number}</span>
+              <span className="font-mono text-sm font-medium text-brand-light">{step.number}</span>
               <h3 className="mt-4 text-lg font-semibold tracking-tight text-foreground">
                 {step.title}
               </h3>
