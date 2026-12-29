@@ -15,7 +15,7 @@ export function ImagePlaceholder({ label, className, compact = false }: ImagePla
       role="img"
       aria-label={label}
       className={cn(
-        "flex w-full flex-col items-center justify-center gap-2 border border-dashed border-dash bg-surface-strong text-muted-foreground",
+        "flex w-full flex-col items-center justify-center gap-2 border border-dashed border-dash bg-surface-strong text-muted-foreground backdrop-blur-md",
         className,
       )}
     >

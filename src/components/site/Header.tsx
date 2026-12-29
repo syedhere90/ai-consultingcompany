@@ -10,7 +10,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-border bg-background/45 backdrop-blur-xl">
       <div className="mx-auto grid h-16 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 lg:grid-cols-[1fr_auto_1fr] lg:px-8">
         <Logo />
 
@@ -44,7 +44,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav aria-label="Mobile" className="border-t border-border bg-background lg:hidden">
+        <nav aria-label="Mobile" className="border-t border-border lg:hidden">
           <div className="mx-auto flex max-w-6xl flex-col px-5 py-3">
             {NAV_LINKS.map((link) => (
               <a

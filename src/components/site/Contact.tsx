@@ -23,7 +23,7 @@ type FieldErrors = Partial<
 >;
 
 const EMPTY = { fullName: "", email: "", serviceInterest: "", projectDetails: "", trap: "" };
-const fieldClass = "h-11 rounded-xl bg-background px-3.5 shadow-none";
+const fieldClass = "h-11 rounded-xl bg-surface-strong px-3.5 shadow-none";
 
 export function Contact() {
   const submit = useServerFn(submitContact);
@@ -81,7 +81,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="px-5 py-20 lg:px-8 lg:py-28">
-      <div className="mx-auto grid max-w-6xl overflow-hidden rounded-3xl border border-border bg-card lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <div className="mx-auto grid max-w-6xl glass overflow-hidden rounded-3xl border border-border lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
         <div className="border-b border-border bg-surface p-8 sm:p-12 lg:border-r lg:border-b-0">
           <p className="text-sm font-medium text-brand">Contact</p>
           <h2 className="mt-3 text-3xl leading-tight font-semibold tracking-[-0.03em] text-foreground sm:text-4xl">
@@ -93,7 +93,7 @@ export function Contact() {
           </p>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="mt-8 inline-flex items-center gap-3 rounded-full border border-border bg-background px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-dash"
+            className="mt-8 inline-flex items-center gap-3 rounded-full border border-border bg-surface-strong px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-dash"
           >
             <Mail className="size-4 text-brand" aria-hidden />
             {CONTACT_EMAIL}
@@ -185,7 +185,7 @@ export function Contact() {
                   value={values.projectDetails}
                   onChange={(event) => update("projectDetails", event.target.value)}
                   aria-invalid={Boolean(errors.projectDetails)}
-                  className="rounded-xl bg-background px-3.5 py-3 shadow-none"
+                  className="rounded-xl bg-surface-strong px-3.5 py-3 shadow-none"
                 />
               </Field>
 

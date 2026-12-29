@@ -32,7 +32,7 @@ export function Services() {
         <div
           role="tablist"
           aria-label="Filter services"
-          className="mt-10 inline-flex max-w-full gap-1 overflow-x-auto rounded-full border border-border bg-background p-1"
+          className="mt-10 inline-flex max-w-full gap-1 overflow-x-auto rounded-full border border-border bg-surface-strong p-1 backdrop-blur-md"
         >
           {TABS.map((tab) => {
             const selected = tab.value === active;
@@ -70,7 +70,7 @@ export function Services() {
               <article
                 key={service.title}
                 className={cn(
-                  "group flex rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-dash hover:shadow-lift",
+                  "group glass flex rounded-2xl border border-border p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-lift",
                   service.featured
                     ? "flex-col gap-6 sm:col-span-2 sm:flex-row sm:items-stretch"
                     : "flex-col",
