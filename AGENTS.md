@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Home page sections live in `src/components/site/`, one file per section, composed in `src/routes/index.tsx`. Why: keeps the single-page layout modular.
+- Shared site content (brand name, nav links, services list) lives in `src/lib/site.ts`. Why: the services list feeds the grid, the form dropdown and the footer.
+- Image slots use `ImagePlaceholder` (empty dashed frame), never generated or stock images. Why: the owner drops real images in later.
+- The contact form submits through `src/lib/contact.functions.ts`, which stores the row and then notifies the owner. Why: no submission may exist only in the browser.
